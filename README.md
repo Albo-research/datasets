@@ -34,6 +34,7 @@ One JSON record per floor:
   "id": "swiss-dwellings/12345/0",
   "source": "swiss-dwellings",
   "licence": "CC-BY-4.0",
+  "region": "CH",
   "units": "m",
   "boundary": [[0, 0], [12.4, 0], [12.4, 9.1], [0, 9.1]],
   "rooms": [
@@ -49,6 +50,7 @@ One JSON record per floor:
 - `rooms[].type` uses one shared vocabulary; each converter maps its source's labels to it.
 - `graph` lists which rooms connect and how (door, opening, wall), for graph-based models.
 - `source` and `licence` sit on every record, so a training set can be filtered by licence at any time.
+- `region` is the country code where the building stands, so models can learn local norms and be tested per market.
 
 ## Citing
 
